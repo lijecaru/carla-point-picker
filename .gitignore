@@ -1,0 +1,5 @@
+tests/data/*.xodr
+__pycache__/
+*.pyc
+.pytest_cache/
+points.json
